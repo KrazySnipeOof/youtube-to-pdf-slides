@@ -1,0 +1,7 @@
+Flask
+python-dotenv
+requests
+youtube-transcript-api
+python-pptx
+yt-dlp
+openai-whisper
